@@ -6,6 +6,10 @@ To advance research in open-ended medical visual question answering (VQA) evalua
 
 This shared task aims to encourage the development of novel evaluation methods that leverage multiple expert references and perspectives. Beyond improving automatic evaluation, we hope to advance our understanding of medical expert preferences, inter-expert variability, and the role of diverse expert judgments in assessing medical responses. These insights may have broader implications for developing automatic evaluation metrics and reward functions for training and aligning medical AI systems.
 
+CHALLENGE PLATFORM: https://www.codabench.org/competitions/18491/
+
+WEBSITE: https://sites.google.com/view/mediqa2027/mediqa-eval
+
 **References**
 1. <ins>**Overview of the MEDIQA-EVAL 2026 Shared Task on Evaluation Metrics in Medical Multimodal Question Answering.**</ins> Asma Ben Abacha, Wen-wai Yim. Proceedings of the 8th Workshop on Clinical Natural Language Processing (Clinical NLP) @ LREC 2026. Proceedings of the 7th Clinical Natural Language Processing Workshop. https://aclanthology.org/2026.clinicalnlp-1.1/
 2. <ins>**MORQA: Benchmarking Evaluation Metrics for Medical Open-Ended Question Answering.**</ins> Wen-wai Yim, Asma Ben Abacha, Zixuan Yu, Robert Doerning, Fei Xia, Meliha Yetisgen. LREC 2026. https://aclanthology.org/2026.lrec-1.396.pdf
